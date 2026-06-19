@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Abhishek Shrivastava | AI & ML Engineer & Developer</title>
+  <meta name="description" content="Portfolio of Abhishek Shrivastava, a B.Tech Artificial Intelligence and Machine Learning student at SIT Pune, building real-world AI products and browser extensions.">
+  <meta name="keywords" content="Abhishek Shrivastava, AI, Machine Learning, Data Science, Full-Stack Developer, SentinelShield JIT, Symbiosis Institute of Technology">
+  <meta name="author" content="Abhishek Shrivastava">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background FX -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="ai-grid-overlay"></div>
+  <div class="glow-orbs">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+  </div>
+  <div class="mouse-glow"></div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        AS<span class="logo-dot"></span>
+      </a>
+      
+      <button class="mobile-nav-toggle" aria-label="Toggle menu" id="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- SECTION 1: HERO -->
+  <section id="hero">
+    <div class="section-container hero-container">
+      <div class="hero-content reveal">
+        <span class="hero-subtitle">B.Tech Student @ SIT Pune</span>
+        <h1 class="hero-title text-gradient">Abhishek Shrivastava</h1>
+        
+        <div class="hero-role-container">
+          <span class="hero-role-prefix">></span>
+          <span class="hero-role">AI & Machine Learning Student</span>
+        </div>
+        
+        <p class="hero-intro">
+          I am a B.Tech student in Artificial Intelligence and Machine Learning at Symbiosis Institute of Technology, Pune. I am interested in machine learning, data science, and building applications that solve real-world problems. My work includes developing an AI-powered phishing detection extension, a civic infrastructure reporting platform, and machine learning applications focused on wellness prediction and analytics. I enjoy working with Python, JavaScript, and TypeScript across the full project lifecycle, from development and model training to deployment.
+        </p>
+        
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary btn-magnetic" id="hero-cta-projects">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary btn-magnetic" id="hero-cta-contact">
+            <span>Contact Me</span>
+          </a>
+        </div>
+        
+        <div class="hero-socials">
+          <a href="https://github.com/abhishek-shrivastava404" target="_blank" rel="noopener noreferrer" title="GitHub" id="social-hero-github">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/abhishek-s-646487304/" target="_blank" rel="noopener noreferrer" title="LinkedIn" id="social-hero-linkedin">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:abhishekshrivastava0246@gmail.com" title="Email" id="social-hero-email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="mouse-scroll"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: STATS -->
+  <section id="stats" class="section-container">
+    <div class="stats-grid reveal">
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="112,000+">0</span>
+        <span class="stat-label">Phishing URLs For Training</span>
+      </div>
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="81%">0</span>
+        <span class="stat-label">Detection Accuracy</span>
+      </div>
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="12,000+">0</span>
+        <span class="stat-label">Records Analyzed</span>
+      </div>
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="30+">0</span>
+        <span class="stat-label">Interactive Charts</span>
+      </div>
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="4+">0</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+      <div class="stat-card glass-card spotlight-card">
+        <span class="stat-number" data-target="1">0</span>
+        <span class="stat-label">Published Browser Extension</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: ABOUT -->
+  <section id="about" class="section-container">
+    <h2 class="section-title reveal">About Me</h2>
+    <div class="about-content">
+      <!-- Profile Photo Column -->
+      <div class="about-photo-wrapper reveal-left">
+        <div class="profile-photo-container glass-card spotlight-card">
+          <div class="profile-photo-inner">
+            <!-- Tries to load assets/profile.jpg. If not found, displays a custom vector AI avatar -->
+            <img src="assets/profile.jpg" alt="Abhishek Shrivastava" class="profile-photo-img" onerror="this.style.display='none'; document.querySelector('.profile-photo-placeholder').style.display='flex';">
+            <div class="profile-photo-placeholder" style="display: none;">
+              <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="profile-photo-scanline"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <p>
+          I am currently pursuing a Bachelor of Technology in Artificial Intelligence and Machine Learning at Symbiosis Institute of Technology, Pune. Through academic projects, personal initiatives, and internship experience, I have gained practical exposure to machine learning, data analytics, web development, and AI-powered applications.
+        </p>
+        <p>
+          My projects focus on solving practical challenges through data-driven approaches, privacy-first design, and modern software development practices. I enjoy building solutions that combine machine learning models, web technologies, and user-centric design. I continuously learn through projects, certifications, hackathons, and hands-on experimentation with emerging technologies.
+        </p>
+      </div>
+      
+      <div class="about-highlights reveal-right">
+        <div class="highlight-box glass-card spotlight-card">
+          <h3>Mission</h3>
+          <p>To build practical technology solutions that combine artificial intelligence, data science, and software development to solve real-world problems.</p>
+        </div>
+        <div class="highlight-box glass-card spotlight-card">
+          <h3>Vision</h3>
+          <p>To grow into a skilled Artificial Intelligence and Machine Learning professional capable of building impactful and responsible technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 & 5: EDUCATION & EXPERIENCE -->
+  <section id="education" class="section-container">
+    <div class="edu-exp-grid">
+      
+      <!-- EDUCATION -->
+      <div class="edu-column reveal-left">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline-wrapper">
+          <div class="timeline-card glass-card spotlight-card">
+            <span class="timeline-date">2024 – 2028</span>
+            <h3 class="timeline-title">Bachelor of Technology</h3>
+            <h4 class="timeline-sub">AI & Machine Learning</h4>
+            <p class="timeline-sub">Symbiosis Institute of Technology, Pune</p>
+            <span class="cgpa-badge">CGPA: 7.47 (Till Sem 3)</span>
+            
+            <div class="timeline-details" style="margin-top: 16px;">
+              <p style="font-weight: 600; margin-bottom: 6px; font-size: 0.85rem; text-transform: uppercase; color: var(--text-dark);">Core Coursework:</p>
+              <div class="project-tags" style="margin-bottom: 12px;">
+                <span>Machine Learning</span>
+                <span>Data Structures & Algorithms</span>
+                <span>Database Systems</span>
+                <span>AI Fundamentals</span>
+              </div>
+              <div class="edu-achievement">
+                <i class="fas fa-award" style="color: var(--accent); margin-right: 6px;"></i>
+                Presented <strong>SentinelShield JIT</strong> at SIT Pune Industry Conclave and received faculty recommendation for open-source release.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- EXPERIENCE -->
+      <div id="experience" class="exp-column reveal-right">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline-wrapper">
+          <div class="timeline-card glass-card spotlight-card">
+            <span class="timeline-date">Dec 2025 – Jan 2026</span>
+            <h3 class="timeline-title">Data Science & Analytics Intern</h3>
+            <h4 class="timeline-sub">Future Interns (Remote)</h4>
+            
+            <div class="timeline-details">
+              <ul>
+                <li>Applied Python and pandas across the full data pipeline including cleaning, EDA, visualization, and reporting.</li>
+                <li>Generated data-driven insights from real-world datasets.</li>
+                <li>Created visualizations and analytical reports.</li>
+                <li>Collaborated remotely in a distributed team environment.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- SECTION 6: FEATURED PROJECTS -->
+  <section id="projects" class="section-container">
+    <div class="projects-section-header reveal">
+      <h2 class="section-title">Featured Projects</h2>
+      <p style="max-width: 600px; margin-top: 10px;">A showcase of functional solutions combining client-side machine learning, predictive models, and mapping APIs.</p>
+    </div>
+
+    <!-- Centerpiece SentinelShield JIT -->
+    <div class="centerpiece-project reveal">
+      <div class="glass-card premium-glow-card spotlight-card">
+        <span class="centerpiece-badge">Featured Project</span>
+        
+        <div class="project-grid-main">
+          
+          <div class="project-info">
+            <h3>SentinelShield JIT</h3>
+            <span class="project-subtitle">AI-Powered Phishing Detection Extension</span>
+            
+            <p class="project-desc">
+              A privacy-first web browser extension that identifies and thwarts phishing attacks entirely on the client-side. To prevent data leakage and latency, no user metrics or URLs are sent to external databases for threat evaluations.
+            </p>
+            
+            <div class="project-specs">
+              <div class="spec-item">
+                <span>Accuracy</span>
+                <span>81% Detection</span>
+              </div>
+              <div class="spec-item">
+                <span>False Positives</span>
+                <span>&lt; 5% Rate</span>
+              </div>
+              <div class="spec-item">
+                <span>Training Set</span>
+                <span>112k+ PhishTank URLs</span>
+              </div>
+              <div class="spec-item">
+                <span>Deployment</span>
+                <span>Microsoft Edge Add-ons</span>
+              </div>
+            </div>
+            
+            <div class="project-tags">
+              <span>TypeScript</span>
+              <span>TensorFlow.js</span>
+              <span>Vite</span>
+              <span>Chrome Manifest V3</span>
+              <span>jsQR</span>
+              <span>Python</span>
+              <span>GitHub</span>
+            </div>
+            
+            <div class="hero-ctas" style="margin-bottom: 0;">
+              <a href="https://github.com/abhishek-shrivastava404/Sentinel--Shield--JIT" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <i class="fab fa-github"></i>
+                <span>Source Code</span>
+              </a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/sentinelshield-jit/mjnlclhlcadlfjmakcmicpebijcmpain" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Edge Store Link</span>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Interactive Layer Display -->
+          <div class="project-visual">
+            <div class="defense-visualizer">
+              <h4>
+                <span>6-Layer Defense Architecture</span>
+                <span id="active-layer-indicator">Click layers to inspect</span>
+              </h4>
+              
+              <div class="defense-layers">
+                <div class="defense-layer active" data-layer-id="1">
+                  <span class="defense-layer-num">01</span>
+                  <span class="defense-layer-name">URL Normalization</span>
+                  <span class="defense-layer-status">Active</span>
+                </div>
+                <div class="defense-layer" data-layer-id="2">
+                  <span class="defense-layer-num">02</span>
+                  <span class="defense-layer-name">PhishTank Index Cache</span>
+                  <span class="defense-layer-status">Local</span>
+                </div>
+                <div class="defense-layer" data-layer-id="3">
+                  <span class="defense-layer-num">03</span>
+                  <span class="defense-layer-name">TensorFlow.js ML Model</span>
+                  <span class="defense-layer-status">Client Model</span>
+                </div>
+                <div class="defense-layer" data-layer-id="4">
+                  <span class="defense-layer-num">04</span>
+                  <span class="defense-layer-name">QR & Script Scanner</span>
+                  <span class="defense-layer-status">jsQR</span>
+                </div>
+                <div class="defense-layer" data-layer-id="5">
+                  <span class="defense-layer-num">05</span>
+                  <span class="defense-layer-name">Virtual DOM Sandbox</span>
+                  <span class="defense-layer-status">Heuristic</span>
+                </div>
+                <div class="defense-layer" data-layer-id="6">
+                  <span class="defense-layer-num">06</span>
+                  <span class="defense-layer-name">JIT Interception Block</span>
+                  <span class="defense-layer-status">Block Engine</span>
+                </div>
+              </div>
+              
+              <div class="defense-detail-box" id="defense-layer-details">
+                <strong>Layer 1: URL Pre-Processing & Normalization</strong>
+                <p style="margin-top: 8px; font-size: 0.9rem; color: var(--text-sub);">
+                  De-obfuscates incoming URLs in real-time. It strips hex characters, resolves redirects, cleans query trackers, and standardizes character encodings to reveal hidden destination hostnames before security evaluation.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Secondary Projects -->
+    <div class="projects-grid">
+      
+      <!-- CivicConnect -->
+      <div class="project-card glass-card spotlight-card reveal-left">
+        <div class="project-card-header">
+          <span class="project-card-date">Mar 2026 – May 2026</span>
+          <i class="fas fa-map-marked-alt project-card-icon"></i>
+        </div>
+        
+        <h3>CivicConnect</h3>
+        <p>
+          A crowdsourced civic infrastructure reporting platform enabling citizens to report community issues using automatic geolocational tagging.
+        </p>
+        
+        <div class="project-card-highlights">
+          <ul>
+            <li>Real-Time Tracking Dashboard for municipalities</li>
+            <li>GPS-Based Location Issue Mapping</li>
+            <li>Citizen Feedback Loops & Resolution Updates</li>
+            <li>Municipal Status Workflows</li>
+          </ul>
+        </div>
+        
+        <div class="project-tags" style="margin-bottom: 24px;">
+          <span>JavaScript</span>
+          <span>REST APIs</span>
+          <span>Geolocation APIs</span>
+        </div>
+        
+        <div class="project-card-footer">
+          <a href="https://github.com/abhishek-shrivastava404/CivicConnect" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.8rem;">
+            <i class="fab fa-github"></i> Source
+          </a>
+        </div>
+      </div>
+
+      <!-- RISE -->
+      <div class="project-card glass-card spotlight-card reveal-right">
+        <div class="project-card-header">
+          <span class="project-card-date">Oct 2025 – Nov 2025</span>
+          <i class="fas fa-chart-line project-card-icon"></i>
+        </div>
+        
+        <h3>RISE</h3>
+        <p>
+          A machine learning web dashboard designed to predict employee wellness levels and attrition risks using behavioral telemetry datasets.
+        </p>
+        
+        <div class="project-card-highlights">
+          <ul>
+            <li>Trained on over 12,000 employee data records</li>
+            <li>Dual prediction nodes: Wellness Score & Attrition Risk</li>
+            <li>Interactive analytics with 30+ interactive charts</li>
+            <li>Fast hosting interface built on Streamlit</li>
+          </ul>
+        </div>
+        
+        <div class="project-tags" style="margin-bottom: 24px;">
+          <span>Python</span>
+          <span>Streamlit</span>
+          <span>XGBoost</span>
+          <span>Scikit-Learn</span>
+          <span>Plotly</span>
+          <span>Pandas</span>
+          <span>Joblib</span>
+        </div>
+        
+        <div class="project-card-footer">
+          <a href="https://github.com/abhishek-shrivastava404/RISE-Resilience-index-for-stress-and-indurance" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.8rem;">
+            <i class="fab fa-github"></i> Source
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: SKILLS -->
+  <section id="skills" class="section-container">
+    <h2 class="section-title reveal">Technical Skills</h2>
+    
+    <div class="skills-grid reveal">
+      
+      <!-- Languages -->
+      <div class="skills-category glass-card spotlight-card">
+        <h3>Programming</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Python</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">TypeScript</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">SQL</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Java</span>
+              <span class="skill-percentage">65%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 65%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI & ML -->
+      <div class="skills-category glass-card spotlight-card">
+        <h3>AI & Machine Learning</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">TensorFlow.js</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Scikit-Learn</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">XGBoost</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Pandas / DataPrep</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Streamlit / Plotly</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Web Dev & DB -->
+      <div class="skills-category glass-card spotlight-card">
+        <h3>Web & Platforms</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">React</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Node.js</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Vite / Bundlers</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">Git & GitHub</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span class="skill-name">jsQR Scanner</span>
+              <span class="skill-percentage">70%</span>
+            </div>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: CERTIFICATIONS -->
+  <section id="certifications" class="section-container">
+    <h2 class="section-title reveal">Certifications</h2>
+    
+    <div class="certs-header reveal">
+      <div class="certs-search">
+        <i class="fas fa-search"></i>
+        <input type="text" id="cert-search-input" placeholder="Search certificates...">
+      </div>
+      
+      <div class="certs-filters">
+        <button class="filter-badge active" data-filter="all">All</button>
+        <button class="filter-badge" data-filter="google">Google</button>
+        <button class="filter-badge" data-filter="symbiosis">SIT Pune</button>
+        <button class="filter-badge" data-filter="infosys">Infosys</button>
+        <button class="filter-badge" data-filter="hashgraph">Hashgraph</button>
+        <button class="filter-badge" data-filter="deeplearning">DeepLearning.AI</button>
+        <button class="filter-badge" data-filter="nptel">NPTEL</button>
+      </div>
+    </div>
+
+    <!-- Masonry Cards -->
+    <div class="certs-gallery reveal">
+      
+      <div class="cert-card glass-card spotlight-card" data-provider="google" data-img="assets/certificates/google_hackathon.jpg" id="cert-google">
+        <div>
+          <span class="cert-provider">Google</span>
+          <h3 class="cert-title">Gen AI Exchange Hackathon</h3>
+        </div>
+        <div class="cert-meta">
+          <span class="cert-date">Jan 2026</span>
+          <i class="fas fa-shield-halved cert-badge-icon"></i>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card spotlight-card" data-provider="symbiosis" data-img="assets/certificates/sit_agentic_ai.jpg" id="cert-sit">
+        <div>
+          <span class="cert-provider">Symbiosis Institute of Technology</span>
+          <h3 class="cert-title">Agentic AI & Quantum Agents</h3>
+        </div>
+        <div class="cert-meta">
+          <span class="cert-date">Aug 2025</span>
+          <i class="fas fa-atom cert-badge-icon"></i>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card spotlight-card" data-provider="infosys" data-img="assets/certificates/infosys_ml.jpg" id="cert-infosys">
+        <div>
+          <span class="cert-provider">Infosys Springboard</span>
+          <h3 class="cert-title">Supervised Learning Models</h3>
+        </div>
+        <div class="cert-meta">
+          <span class="cert-date">Jan 2026</span>
+          <i class="fas fa-brain cert-badge-icon"></i>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card spotlight-card" data-provider="hashgraph" data-img="assets/certificates/hashgraph_developer.jpg" id="cert-hashgraph">
+        <div>
+          <span class="cert-provider">The Hashgraph Association</span>
+          <h3 class="cert-title">Hashgraph Developer Certification</h3>
+        </div>
+        <div class="cert-meta">
+          <span class="cert-date">Aug 2025</span>
+          <i class="fas fa-network-wired cert-badge-icon"></i>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card spotlight-card" data-provider="deeplearning" data-img="assets/certificates/AI4_Youth_Ideathon.jpg" id="cert-deeplearning">
+        <div>
+          <span class="cert-provider">AI4 Youth Ideathon</span>
+          <h3 class="cert-title">AI4_Youth_Ideathon</h3>
+        </div>
+        <div class="cert-meta">
+          <span class="cert-date">Oct 2025</span>
+          <i class="fas fa-network-wired cert-badge-icon"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Fullscreen Certificate Modal Viewer -->
+  <div class="cert-modal" id="cert-viewer-modal">
+    <div class="cert-modal-content">
+      <button class="cert-modal-close" id="cert-modal-close-btn" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div class="cert-modal-visual">
+        <!-- Renders image if uploaded, otherwise custom badge vector -->
+        <img class="cert-modal-image" src="" alt="Certificate Image">
+        <i class="fas fa-certificate cert-modal-placeholder-badge"></i>
+        <div class="cert-modal-placeholder-name">Certification Name</div>
+      </div>
+      
+      <div class="cert-modal-info">
+        <span class="cert-modal-provider text-gradient" style="font-family: var(--font-mono); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.1em;">Google</span>
+        <h3 class="cert-modal-title" style="margin-top: 4px;">Certificate Title</h3>
+        <p class="cert-modal-date" style="font-size: 0.85rem; color: var(--text-dark);">Date</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 9: ACHIEVEMENTS -->
+  <section id="achievements" class="section-container">
+    <h2 class="section-title reveal">Key Achievements</h2>
+    <div class="achievements-grid reveal">
+      
+      <div class="achievement-card glass-card spotlight-card">
+        <div class="achievement-icon-box">
+          <i class="fab fa-edge"></i>
+        </div>
+        <p>Published SentinelShield JIT on Microsoft Edge Add-on Store</p>
+      </div>
+      
+      <div class="achievement-card glass-card spotlight-card clickable-achievement" id="achievement-conclave">
+        <div class="achievement-icon-box">
+          <i class="fas fa-chalkboard-user"></i>
+        </div>
+        <p>Presented SentinelShield JIT at SIT Pune Industry Conclave</p>
+        <span class="achievement-media-badge"><i class="fas fa-images"></i> View Media</span>
+      </div>
+
+      <div class="achievement-card glass-card spotlight-card">
+        <div class="achievement-icon-box">
+          <i class="fas fa-briefcase"></i>
+        </div>
+        <p>Completed Data Science & Analytics Internship</p>
+      </div>
+
+      <div class="achievement-card glass-card spotlight-card">
+        <div class="achievement-icon-box">
+          <i class="fas fa-code"></i>
+        </div>
+        <p>Completed Google Gen AI Exchange Hackathon</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Fullscreen Achievement Modal Viewer -->
+  <div class="cert-modal" id="achievement-viewer-modal">
+    <div class="cert-modal-content" style="max-width: 900px;">
+      <button class="cert-modal-close" id="achievement-modal-close-btn" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div class="cert-modal-info">
+        <span class="text-gradient" style="font-family: var(--font-mono); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.1em;">Conclave Media Gallery</span>
+        <h3 style="margin-top: 4px; margin-bottom: 12px;">SIT Pune Industry Conclave Presentation</h3>
+        <p style="color: var(--text-sub); font-size: 0.9rem; margin-bottom: 10px;">Presented SentinelShield JIT to the industry panel, receiving recommendation for open-source release.</p>
+      </div>
+
+      <div class="achievement-modal-grid">
+        <div class="achievement-media-container">
+          <span class="media-label"></span>
+          <div class="achievement-media-box">
+            <img class="achievement-modal-img-el" src="assets/conclave_dean.jpg" alt="Conclave Presentation with Dean" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="achievement-placeholder-box" style="display: none;">
+              <i class="fas fa-users-rectangle"></i>
+              <span>conclave_dean.jpg</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievement-media-container">
+          <span class="media-label"></span>
+          <div class="achievement-media-box">
+            <img class="achievement-modal-img-el" src="assets/conclave_certificate.jpg" alt="Presentation Certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="achievement-placeholder-box" style="display: none;">
+              <i class="fas fa-file-invoice"></i>
+              <span>conclave_certificate.jpg</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 11: CURRENT FOCUS -->
+<section id="focus" class="section-container">
+    <h2 class="section-title reveal">Current Focus</h2>
+    
+    <div class="focus-layout reveal">
+      
+      <div class="focus-display">
+        <div class="focus-card glass-card spotlight-card">
+          <div class="focus-pulse"></div>
+          <div class="focus-details">
+            <h4>SentinelShield JIT</h4>
+            <p>Enhancing client-side model accuracy and false-positive rates.</p>
+          </div>
+        </div>
+        
+        <div class="focus-card glass-card spotlight-card">
+          <div class="focus-pulse"></div>
+          <div class="focus-details">
+            <h4>Machine Learning Projects</h4>
+            <p>Integrating federated learning methods into offline browser contexts.</p>
+          </div>
+        </div>
+
+        <div class="focus-card glass-card spotlight-card">
+          <div class="focus-pulse"></div>
+          <div class="focus-details">
+            <h4>AI-Assistant</h4>
+            <p>Developing an intelligent AI assistant focused on productivity, learning, and real-world problem solving.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="focus-graphic">
+        <div class="graphic-ring ring-outer"></div>
+        <div class="graphic-ring ring-inner"></div>
+        <div class="graphic-core">AI/ML</div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- SECTION 12: CONTACT -->
+  <section id="contact" class="section-container">
+    <h2 class="section-title reveal">Let's Build Something Meaningful</h2>
+    
+    <div class="contact-layout reveal">
+      
+      <div class="contact-form-wrapper glass-card spotlight-card">
+        <form class="contact-form" id="portfolio-contact-form">
+          <!-- Web3Forms API Key Configuration -->
+          <!-- To receive real emails silently, get a free key from https://web3forms.com and paste it in the value below. -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+          
+          <div class="form-group">
+            <label for="form-name">Name</label>
+            <input type="text" name="name" class="form-control" id="form-name" placeholder="Your Name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-email">Email</label>
+            <input type="email" name="email" class="form-control" id="form-email" placeholder="Your Mail-ID" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" name="subject" class="form-control" id="form-subject" placeholder="Project Discussion" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea name="message" class="form-control" id="form-message" placeholder="Hi Abhishek, I'd like to collaborate..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" id="btn-submit-form" style="align-self: flex-start;">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+      <div class="contact-info-panel">
+        
+        <div class="info-cards">
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="info-details">
+              <h4>Email</h4>
+              <p><a href="mailto:abhishekshrivastava0246@gmail.com">abhishekshrivastava0246@gmail.com</a></p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <i class="fas fa-location-dot"></i>
+            </div>
+            <div class="info-details">
+              <h4>Location</h4>
+              <p>Pune, Maharashtra, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials-group">
+          <h4>Social Interfaces</h4>
+          <div class="contact-socials">
+            <a href="https://github.com/abhishek-shrivastava404" target="_blank" rel="noopener noreferrer" class="contact-socials-btn" title="GitHub" id="social-contact-github">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/abhishek-s-646487304/" target="_blank" rel="noopener noreferrer" class="contact-socials-btn" title="LinkedIn" id="social-contact-linkedin">
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- FORM SUCCESS MODAL -->
+  <div class="form-success-overlay" id="form-success-window">
+    <div class="form-success-card">
+      <i class="fas fa-circle-check success-icon"></i>
+      <h3>Transmission Successful</h3>
+      <p>Your message has been processed successfully. Abhishek will respond shortly via email.</p>
+      <button class="btn btn-primary" id="success-modal-close-btn" style="width: auto; padding: 10px 24px;">Close Interface</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-layout">
+      <div class="footer-info">
+        <a href="#hero" class="footer-logo">
+          Abhishek Shrivastava<span></span>
+        </a>
+        <p>Building AI-Powered Applications, Data-Driven Solutions, and Real-World Projects.</p>
+      </div>
+      
+      <span class="footer-copyright">© 2026 Abhishek Shrivastava. All Rights Reserved.</span>
+      
+      <button class="footer-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll to top" id="footer-top-btn">
+        <i class="fas fa-chevron-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
